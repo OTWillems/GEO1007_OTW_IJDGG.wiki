@@ -1,6 +1,6 @@
 # GEOWEB 2015-2016
   
-Welcome to the wiki of GEOWEB class (GEO1007) of master program Geomatics of O. Willems and IJ. Groeneveld 
+Welcome to the wiki of GEOWEB class (GEO1007) of master program Geomatics of O.T. Willems and IJ.D.G. Groeneveld 
   
 #Introduction 
   
