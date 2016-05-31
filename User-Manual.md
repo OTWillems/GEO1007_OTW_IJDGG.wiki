@@ -15,7 +15,7 @@ first make sure you fulfill all prerequisites:
 
 There are 3 scripts that can be run, temporal visualisation (SVG) of a mirrored y-axis bar chart
 
-'myFunction1', 'myFunction2', 'myFunction3'
+`myFunction1`, `myFunction2`, `myFunction3`
 
     myFunction
 
