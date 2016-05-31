@@ -3,8 +3,6 @@
 Welcome to the wiki of GEOWEB class (GEO1007: Geoweb Technology) of master program Geomatics for the Built Environment of O.T. Willems and IJ.D.G. Groeneveld 
   
 #Introduction 
-
-### WMS
 A Web Map Service (WMS) is a standard protocol for serving georeferenced map images over the internet. The Open Geospatial Consortium (OGC) developed the WMS specification and first published it is 1999. OGC released WMS version 1.0.0 in April 2000, in the following years newer versions of WMS were released.
 WMS specifies a number of request type, two of them are required by any WMS server:
 * GetCapabilities: the request returns the parameters of the WMS, such as the map image format, WMS version, and the available layers with their specific map bounding box, Coordinate Reference Systems (CRS), Universal Resource Indentifier (URI) of the data.
