@@ -14,6 +14,7 @@ Request types that WMS providers optionally can support are:
 * DescribeLayer: this request returns the feature types of the specified layer/layers, which can be further described using WFS or WCS requests. This request is dependent on the Styled Layer Description (SLD) Profile of the WMS.
 * GetLegendGraphic: this request returns an image of the map's legend, providing a visual guide to the map elements.
 
+Source: https://en.wikipedia.org/wiki/Web_Map_Service
  
 -- what is a webmap
  
