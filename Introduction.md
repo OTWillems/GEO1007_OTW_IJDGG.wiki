@@ -1,6 +1,11 @@
 # GEOWEB 2015-2016
-  
-Welcome to the wiki of GEOWEB class (GEO1007: Geoweb Technology) of master program Geomatics for the Built Environment of O.T. Willems and IJ.D.G. Groeneveld 
+
+Welcome to the wiki of the project done for the course GEO1007: Geoweb Technology of the TU Delft as part of the MSc Geomatics for the Built Environment.
+
+The Introduction gives background information about the project, while the User manual provides information on how to use the findings of the project.
+
+IJ.D.G. Groeneveld & O.T. Willems
+
   
 #Introduction 
 A Web Map Service (WMS) is a standard protocol for serving georeferenced map images over the internet. The Open Geospatial Consortium (OGC) developed the WMS specification and first published it is 1999. OGC released WMS version 1.0.0 in April 2000, in the following years newer versions of WMS were released.
