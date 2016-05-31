@@ -8,14 +8,10 @@ A Web Map Service (WMS) is a standard protocol for serving georeferenced map ima
 WMS specifies a number of request type, two of them are required by any WMS server:
 * GetCapabilities: the request returns the parameters of the WMS, such as the map image format, WMS version, and the available layers with their specific map bounding box, Coordinate Reference Systems (CRS), Universal Resource Indentifier (URI) of the data.
 * GetMap: this request returns a map image. Parameters of this request include the width and height of the map, the CRS, the rendering style, and the image format.
-
-
-
-
-Request types that WMS providers may optionally support include:
-GetFeatureInfo - if a layer is marked as 'queryable' then you can request data about a coordinate of the map image.
-DescribeLayer - returns the feature types of the specified layer or layers, which can be further described using WFS or WCS requests. This request is dependent on the SLD Profile of WMS.[12]
-GetLegendGraphic - return an image of the map's legend image, giving a visual guide to map elements.
+Request types that WMS providers optionally can support are:
+* GetFeatureInfo: this request provides information if the layer is marked as 'queryable'. When this is the case the user can request data e.g. about a specific coordinate  of the map image.
+* DescribeLayer: this request returns the feature types of the specified layer/layers, which can be further described using WFS or WCS requests. This request is dependent on the Styled Layer Description (SLD) Profile of the WMS.
+* GetLegendGraphic: this request returns an image of the map's legend, providing a visual guide to the map elements.
 
  
 -- what is a webmap
