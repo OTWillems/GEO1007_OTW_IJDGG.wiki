@@ -13,7 +13,7 @@ IJ.D.G. Groeneveld & O.T. Willems
 
 The need for geospatial data is ever increasing, nowadays people would like to access all kinds of map via the world wide web. In order to provide these webmaps different protocols and services have been developed. This project investigates how to display statistical information on a webmap. To create the webmaps the Web Map Service (WMS) protocol will be used, the statistical information on the webmap will be presented through Scaleable Vector Graphics (SVG). GeoServer will be used for creating and displaying the webmap, in addition a Styled Layer Description (SLD) will describe how the webmap should look like.
 
-**WMS** 
+**WMS**   
 A WMS is a standard protocol for serving georeferenced map images over the internet. The Open Geospatial Consortium (OGC) developed the WMS specification and first published it is 1999. OGC released WMS version 1.0.0 in April 2000, in the following years newer versions of WMS were released.
 WMS specifies a number of request type, two of them are required by any WMS server:
 * GetCapabilities: the request returns the parameters of the WMS, such as the map image format, WMS version, and the available layers with their specific map bounding box, Coordinate Reference Systems (CRS), Universal Resource Indentifier (URI) of the data.
