@@ -48,13 +48,8 @@ Source: http://geoserver.org/about/
 The project investigates how statistical information can be displayed on a webmap using WMS. For the project dummy data is created and used for the investigation. The following data and programs are needed:
 * Data about the features in the shapefile: In this case dummy data is created in MS Excel which describes the amount of users of during regular hours (normal opening hours) and irregular hours (hours that the building is closed) for different buildings at the TU Delft campus.
 * The dummy data described above is imported into MathWorks Matlab (http://nl.mathworks.com/products/matlab/) where it is processed to produce e.g. bar charts with the amount of users during the regular and irregular hours for the different buildings of the TU Delft campus.
-1) shapefile for visualisation --> Dummy QGIS (Basemap, Point)
-
-2) data of the features in the shapefile (xls/csv) --> Dummy Data 
-
-3) license for MathWorks Matlab -->
-
-4) GeoServer
+* A shapefile with the basemap is created and styled using QGIS (http://www.qgis.org/nl/site/). The centerpoint of the TU Delft campus buildings is also prepared in QGIS, this points will be later used for displaying the statistical data on the right place on the map.
+* GeoServer (http://geoserver.org/) is used for creating the webmap with the statistical data about the use of the TU Delft buildings during regular and irregular hours.
   
 # Different visualisations 
 The code provided can generate 3 different kinds of graphics 
