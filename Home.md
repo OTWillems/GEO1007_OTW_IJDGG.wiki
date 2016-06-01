@@ -26,7 +26,7 @@ Source: https://en.wikipedia.org/wiki/Web_Map_Service
 
 SLD is an XML schema specified by the OGC used for describing the appearance of map layers. It can be used for both the rendering of raster and vector data. A typical use of SLD is to instruct a WMS how to render a specific layer.
 
--- what is SLD 
+Source: https://en.wikipedia.org/wiki/Styled_Layer_Descriptor
 
 -- what is SVG 
 
