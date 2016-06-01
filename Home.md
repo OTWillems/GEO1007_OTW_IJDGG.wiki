@@ -5,6 +5,7 @@ Welcome to the wiki of the project done for the course GEO1007: Geoweb Technolog
 This page provides information about the project, while the User manual provides technical information on the code used for the project.
 
 Date: 01-06-2016  
+
 IJ.D.G. Groeneveld & O.T. Willems
 
   
