@@ -32,7 +32,8 @@ SVG is an XML-based vector image format for two-dimensional graphics. The SVG sp
 
 Source: https://en.wikipedia.org/wiki/Scalable_Vector_Graphics
 
-GeoServer is a Java-based software server that allows users to view and edit geospatial data. GeoServer uses the open standards set forth by the OGG. GeoServer offers great flexibility for map creation and data sharing.
+GeoServer is a Java-based software server (built on Geotools, an open source Java GIS toolkit) that allows users to view and edit geospatial data. GeoServer uses the open standards set forth by the OGG. GeoServer offers great flexibility for map creation and data sharing.  
+GeoSerever allows the user to display their spatial information to the world. Implementing the WMS standard, GeoServer can create maps in a variety of output formats. OpenLayers which is a free mapping library integrated into GeoServer is making the map generation quick and easy.  
 
 Source: http://geoserver.org/about/
   
