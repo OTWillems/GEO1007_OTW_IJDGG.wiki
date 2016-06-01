@@ -66,3 +66,5 @@ b) temporal stacked bar chart (one bar for multiple data fields)
 c) statistical pie chart 
 
 -- example 
+
+# Future work
