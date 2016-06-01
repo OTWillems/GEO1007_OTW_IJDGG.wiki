@@ -68,3 +68,120 @@ c) statistical pie chart
 -- example 
 
 # Future work
+
+# Needs to be included:
+
+
+  
+
+
+  
+
+
+What is expected of the 'Documentation' report?  
+
+
+  
+
+
+The size of the report: not more than 5 pages of pure text (not including images and code fragments).  
+
+
+  
+
+
+The documentation should contain at least these three parts:  
+
+
+  
+
+1.Functionality (user perspective)  
+
+
+
+A short description of the purpose and functionality of your application (what does the application do, how can the user interact with it, what kind of data does it publish / show). This part should be written in a way that it is understandable for non-experts (end-users).  
+
+
+  
+
+2.Technical description  
+
+
+
+Documentation of the application from a technical viewpoint. This part must be understandable for (other) developers and implementers, so they can develop it further and/or change it when needed.  
+
+
+It depends a bit on your topic what the content of this technical description should be, but say something about all of these four categories:  
+
+
+  
+
+
+a. Software developed or used:  
+
+•the software you developed yourself: this can be new code ('from scratch'), but also changed or extended code from existing examples. Indicate in the last case the source of the example, and what you had to change or add. - when you developed a web client: a list and short explanation of the  
+
+
+
+JavaScript and html files   
+
+•also describe any server side scripting that was needed (php ?)  
+
+
+•information about software you used without having to change something in the code (complete tools or parts of software libraries). Include: url of the download page of that software, and indication of the version you used for this assignment.  
+
+
+
+•any configuration you had to do for existing tools before they could use them for your intended purpose.  
+
+
+
+  
+
+
+b. (Geo)data and map layers:  
+
+•describe the (geo)data that is published by the application: data that you had to prepare yourself and the datasets that you could use 'as is'; - for the data you had to prepare: what is the data model (table structure)?  - for the data that you had to prepare / pre-process: what are the steps in the process?  
+
+
+•include when applicable in the 'Code' upload the 'create table', 'alter table', or other scripts you used in preparing your data.  
+
+
+
+  
+
+c.Standards  
+
+
+
+Used standards for communication between client and server (WMS, WFS, SOS, other?) and for data encoding (GML, CityGML, X3D, GeoJSON, other?)  
+
+
+  
+
+d.Other  
+
+
+
+Other info that is relevant to understand your application from a technical viewpoint, for example: the communication between server and client (requests, responses), refresh mechanism of the published data in case it is dynamic/real-time (tracking data, weather, etc.)  
+
+
+  
+
+
+  
+
+3.Status of your application  
+
+
+
+Is there a part of the application that does not work well (or not at all) yet?  
+
+
+If so, what is the problem, and how could it be solved (by you if you had more time, or by others after you).  
+
+
+  
+
+
+  
