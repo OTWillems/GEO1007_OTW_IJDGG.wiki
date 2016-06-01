@@ -23,10 +23,6 @@ Request types that WMS providers optionally can support are:
 A WMS server usually serves the map in a bitmap format, e.g. PNG, GIF or JPEG. In addition, Scalable Vector Graphics (SVG) can be included.
 
 Source: https://en.wikipedia.org/wiki/Web_Map_Service
- 
--- what is a webmap
- 
--- what is a WMS 
 
 -- what is SLD 
 
