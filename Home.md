@@ -1,9 +1,10 @@
-# GEOWEB 2015-2016
+# GEO1007: Geoweb Technology
 
 Welcome to the wiki of the project done for the course GEO1007: Geoweb Technology of the TU Delft as part of the MSc Geomatics for the Built Environment.
 
 This page provides information about the project, while the User manual provides technical information on the code used for the project.
 
+Date: 01-06-2016  
 IJ.D.G. Groeneveld & O.T. Willems
 
   
