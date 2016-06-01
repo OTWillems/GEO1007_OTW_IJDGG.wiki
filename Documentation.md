@@ -11,7 +11,6 @@ IJ.D.G. Groeneveld & O.T. Willems
   
 #Introduction
 
-### Webmap
 The need for geospatial data is ever increasing, nowadays people would like to access all kinds of map via the world wide web. In order to provide these webmaps different protocols and services have been developed. This project investigates how to display statistical information on a webmap.
 
 ### WMS  
