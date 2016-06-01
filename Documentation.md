@@ -10,8 +10,10 @@ IJ.D.G. Groeneveld & O.T. Willems
 
   
 #Introduction
+### Webmap
 The need for geospatial data is ever increasing, nowadays people would like to access all kinds of map via the world wide web. In order to provide these webmaps different protocols and services have been developed. This project investigates how to display statistical information on a webmap.
-  
+
+### WMS  
 A Web Map Service (WMS) is a standard protocol for serving georeferenced map images over the internet. The Open Geospatial Consortium (OGC) developed the WMS specification and first published it is 1999. OGC released WMS version 1.0.0 in April 2000, in the following years newer versions of WMS were released.
 WMS specifies a number of request type, two of them are required by any WMS server:
 * GetCapabilities: the request returns the parameters of the WMS, such as the map image format, WMS version, and the available layers with their specific map bounding box, Coordinate Reference Systems (CRS), Universal Resource Indentifier (URI) of the data.
@@ -26,14 +28,17 @@ A WMS server usually serves the map in a bitmap format, e.g. PNG, GIF or JPEG. I
 
 Source: https://en.wikipedia.org/wiki/Web_Map_Service
 
+### SLD
 SLD is an XML schema specified by the OGC used for describing the appearance of map layers. It can be used for both the rendering of raster and vector data. A typical use of SLD is to instruct a WMS how to render a specific layer.
 
 Source: https://en.wikipedia.org/wiki/Styled_Layer_Descriptor
 
+### SVG
 SVG is an XML-based vector image format for two-dimensional graphics. The SVG specification is an open standard developed by the World Wide Web Consortium (W3C) since 1999. Due to the fact that SVG images and their behavior are defined in XML text files, which means that they can be searched, indexed, scripted, and compressed. As the SVG images are XML files they can be created and edited with any text editor, but are mostly created with drawing software. Some degree of SVG rendering support is present in all major modern web browsers like Mozilla Firefox, Internet Explorer, Google Chrome, Opera, Safari, and Microsoft Edge.
 
 Source: https://en.wikipedia.org/wiki/Scalable_Vector_Graphics
 
+### GeoServer
 GeoServer is a Java-based software server (built on Geotools, an open source Java GIS toolkit) that allows users to view and edit geospatial data. GeoServer uses the open standards set forth by the OGG. GeoServer offers great flexibility for map creation and data sharing.  
 GeoSerever allows the user to display their spatial information to the world. Implementing the WMS standard, GeoServer can create maps in a variety of output formats. OpenLayers which is a free mapping library integrated into GeoServer is making the map generation quick and easy.  
 
