@@ -11,20 +11,20 @@ IJ.D.G. Groeneveld & O.T. Willems
   
 #Introduction
 
-The need for geospatial data is ever increasing, nowadays people would like to access all kinds of map via the world wide web. In order to provide these webmaps different protocols and services have been developed. This project investigates how to display statistical information on a webmap.
+The need for geospatial data is ever increasing, nowadays people would like to access all kinds of map via the world wide web. In order to provide these webmaps different protocols and services have been developed. This project investigates how to display statistical information on a webmap. To create the webmaps the Web Map Service (WMS) protocol will be used, the statistical information on the webmap will be presented through Scaleable Vector Graphics (SVG). GeoServer will be used for creating and displaying the webmap, in addition a Styled Layer Description (SLD) will describe how the webmap should look like.
 
 ### WMS  
-A Web Map Service (WMS) is a standard protocol for serving georeferenced map images over the internet. The Open Geospatial Consortium (OGC) developed the WMS specification and first published it is 1999. OGC released WMS version 1.0.0 in April 2000, in the following years newer versions of WMS were released.
+A WMS is a standard protocol for serving georeferenced map images over the internet. The Open Geospatial Consortium (OGC) developed the WMS specification and first published it is 1999. OGC released WMS version 1.0.0 in April 2000, in the following years newer versions of WMS were released.
 WMS specifies a number of request type, two of them are required by any WMS server:
 * GetCapabilities: the request returns the parameters of the WMS, such as the map image format, WMS version, and the available layers with their specific map bounding box, Coordinate Reference Systems (CRS), Universal Resource Indentifier (URI) of the data.
 * GetMap: this request returns a map image. Parameters of this request include the width and height of the map, the CRS, the rendering style, and the image format.
 
 Request types that WMS providers optionally can support are:
 * GetFeatureInfo: this request provides information if the layer is marked as 'queryable'. When this is the case the user can request data e.g. about a specific coordinate  of the map image.
-* DescribeLayer: this request returns the feature types of the specified layer/layers, which can be further described using WFS or WCS requests. This request is dependent on the Styled Layer Description (SLD) Profile of the WMS.
+* DescribeLayer: this request returns the feature types of the specified layer/layers, which can be further described using WFS or WCS requests. This request is dependent on the SLD Profile of the WMS.
 * GetLegendGraphic: this request returns an image of the map's legend, providing a visual guide to the map elements.
 
-A WMS server usually serves the map in a bitmap format, e.g. PNG, GIF or JPEG. In addition, Scalable Vector Graphics (SVG) can be included.
+A WMS server usually serves the map in a bitmap format, e.g. PNG, GIF or JPEG. In addition, SVG can be included.
 
 Source: https://en.wikipedia.org/wiki/Web_Map_Service
 
