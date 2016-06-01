@@ -45,13 +45,16 @@ GeoSerever allows the user to display their spatial information to the world. Im
 Source: http://geoserver.org/about/
   
 # Prerequisites 
-there are 3 main prerequisites: 
+The project investigates how statistical information can be displayed on a webmap using WMS. For the project dummy data is created and used for the investigation. The following data and programs are needed:
+* Data about the features in the shapefile: In this case dummy data is created in MS Excel which describes the amount of users of during regular hours (normal opening hours) and irregular hours (hours that the building is closed) for different buildings at the TU Delft campus.
+* The dummy data described above is imported into MathWorks Matlab (http://nl.mathworks.com/products/matlab/) where it is processed to produce e.g. bar charts with the amount of users during the regular and irregular hours for the different buildings of the TU Delft campus.
+1) shapefile for visualisation --> Dummy QGIS (Basemap, Point)
 
-1) shapefile for visualisation 
+2) data of the features in the shapefile (xls/csv) --> Dummy Data 
 
-2) data of the features in the shapefile (xls/csv) 
+3) license for MathWorks Matlab -->
 
-3) license for MathWorks Matlab 
+4) GeoServer
   
 # Different visualisations 
 The code provided can generate 3 different kinds of graphics 
