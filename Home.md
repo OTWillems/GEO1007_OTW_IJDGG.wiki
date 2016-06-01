@@ -28,7 +28,9 @@ SLD is an XML schema specified by the OGC used for describing the appearance of 
 
 Source: https://en.wikipedia.org/wiki/Styled_Layer_Descriptor
 
--- what is SVG 
+SVG is an XML-based vector image format for two-dimensional graphics. The SVG specification is an open standard developed by the World Wide Web Consortium (W3C) since 1999. Due to the fact that SVG images and their behavior are defined in XML text files, which means that they can be searched, indexed, scripted, and compressed. As the SVG images are XML files they can be created and edited with any text editor, but are mostly created with drawing software. Some degree of SVG rendering support is present in all major modern web browsers like Mozilla Firefox, Internet Explorer, Google Chrome, Opera, Safari, and Microsoft Edge.
+
+Source: https://en.wikipedia.org/wiki/Scalable_Vector_Graphics
 
 -- what is geoserver 
   
