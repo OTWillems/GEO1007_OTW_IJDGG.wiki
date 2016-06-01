@@ -57,15 +57,12 @@ The code provided can generate 3 different kinds of graphics
 
 a) temporal y-mirrored bar charts (with negative y axis showing a 2nd data field) 
 
--- example 
+![bar chart of use of buildings](https://github.com/OTWillems/GEO1007_OTW_IJDGG/blob/master/BarChart.PNG)
 
-b) temporal stacked bar chart (one bar for multiple data fields) 
 
--- example 
+b) statistical pie chart 
 
-c) statistical pie chart 
-
--- example 
+![pie chart of demographic age distribution of districts](https://github.com/OTWillems/GEO1007_OTW_IJDGG/blob/master/PieChart.PNG)
 
 # Future work
 
