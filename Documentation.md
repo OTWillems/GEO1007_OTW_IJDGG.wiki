@@ -56,8 +56,9 @@ The user needs to open the Matlab code for either creating the bar charts or the
 The user needs to prepare the basemap and shapefiles he/she wants with e.g. QGIS. This consists of different steps:
 * It is important to note that the statistical data that needs to be displayed on the map needs to be represented with a point. The user wants to have bar charts which shows the amount of users during regular and irregular hours, for this the user needs to prepare a shapefile with the center points of the buildings, this point will be used to shows the statistical information at the correct spatial location.
 * The first attribute of the features in the points shapefile needs to be identical to the first column in the dummy data which is used to create the bar charts or pie charts. This will be the common column which is used to replace the points with the statistical SVG images in the webmap.  
+Now that the basemap and SVG image with the statistical data are produced the user can start GeoServer to display the resulting webmap. At the moment there are two different types of visualisations for statistical data:
 
-a) temporal y-mirrored bar charts (with negative y axis showing a 2nd data field) 
+* a) temporal y-mirrored bar charts (with negative y axis showing a 2nd data field). This bar charts shows for the Aula and the Library of the TU Delft the amount of users during the regular and irregular hours. 
 
 ![bar chart of use of buildings](https://github.com/OTWillems/GEO1007_OTW_IJDGG/blob/master/BarChart.PNG)
 
