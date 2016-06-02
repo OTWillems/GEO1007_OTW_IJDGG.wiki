@@ -195,5 +195,6 @@ The shapefile that are used as basemap are downloaded from the TOP10NL and clipp
 * TOP10N_delft_gebouw_TUD: this file contains the outlines of the buildings of the TU Delft.
 * TOP10NL_delft_terrein: this file contains the landuse in the municipality of Delft.
 * TOP10NL_delft_water: this file contains the outlines of all the water bodies in the municipality of Delft.
-* TOP10NL_delft_weg: this file contains all the roads in the municipality of Delft.  
+* TOP10NL_delft_weg: this file contains all the roads in the municipality of Delft.
+  
 All these files can be found here: https://github.com/OTWillems/GEO1007_OTW_IJDGG/tree/master/SHP
