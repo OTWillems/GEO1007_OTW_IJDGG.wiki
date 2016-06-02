@@ -24,7 +24,18 @@ GEO1007_Creating_SVG_Figures_Loop.m
     %% GEO1007 - Creating SVG Figures of the usage of the Buildings at the TU Delft Campus
     close all; clear all; clc;
     %-- Created by IJ.D.G. Groeneveld and O.T. Willems
-
+    %% Import dummy data and (pre)processing of the data
+    data = xlsread('DUMMY_DATA.xlsx');
+    [num,txt,raw] = xlsread('DUMMY_DATA.xlsx'); dates = datenum(txt(2:183,2));
+    unidatenum = unique(dates);
+    for j = 1:length(dates)
+        for k = 1:length(unidatenum)
+            if unidatenum(k)==dates(j)
+                dates(j) = k;
+            end
+        end
+    end
+    headers = txt(1,:);
 
 
 
