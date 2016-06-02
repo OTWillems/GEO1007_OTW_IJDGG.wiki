@@ -51,7 +51,7 @@ The project investigates how statistical information can be displayed on a webma
 * A shapefile with the basemap is created and styled using QGIS (http://www.qgis.org/nl/site/). The centerpoint of the TU Delft campus buildings is also prepared in QGIS, this points will be later used for displaying the statistical data on the right place on the map.
 * GeoServer (http://geoserver.org/) is used for creating the webmap with the statistical data about the use of the TU Delft buildings during regular and irregular hours.
   
-# Different visualisations 
+# Different visualisations/functionalities 
 The code provided can generate 3 different kinds of graphics 
   
 
