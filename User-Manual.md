@@ -182,6 +182,8 @@ GEO1007_Creating_SVG_PieChart_Loop.m
     fprintf(fid,'%s',char(SLD(1)));
     fclose(fid);
 
+The resulting SVG figures from the two Matlab scripts can also be found here: https://github.com/OTWillems/GEO1007_OTW_IJDGG/tree/master/SVG
+
 ## Prepare the shapefiles in QGIS
 
 The shapefile that are used as basemap are downloaded from the TOP10NL and clipped to the extents of the municipality of Delft. 
