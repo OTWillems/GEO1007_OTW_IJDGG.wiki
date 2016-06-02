@@ -52,8 +52,8 @@ The project investigates how statistical information can be displayed on a webma
 * GeoServer (http://geoserver.org/) is used for creating the webmap with the statistical data about the use of the TU Delft buildings during regular and irregular hours.
   
 # Different visualisations/functionalities 
-The code provided can generate 3 different kinds of graphics 
-  
+The user needs to open the Matlab code for either creating the bar charts or the pie charts, depending on the statistics that the user wants to display on the map. The Matlab code starts with reading the MS Excel file with the dummy data after which the bar charts or pie charts are created and stored as SVG images in the GeoServer folder.  
+The user needs to prepare the basemap he/she wants with e.g. QGIS.   
 
 a) temporal y-mirrored bar charts (with negative y axis showing a 2nd data field) 
 
@@ -64,12 +64,12 @@ b) statistical pie chart
 
 ![pie chart of demographic age distribution of districts](https://github.com/OTWillems/GEO1007_OTW_IJDGG/blob/master/PieChart.PNG)
 
+1.Functionality (user perspective)  
+A short description of the purpose and functionality of your application (what does the application do, how can the user interact with it, what kind of data does it publish / show). This part should be written in a way that it is understandable for non-experts (end-users).  
+
 # Future work
 
 # Needs to be included:
-
-1.Functionality (user perspective)  
-A short description of the purpose and functionality of your application (what does the application do, how can the user interact with it, what kind of data does it publish / show). This part should be written in a way that it is understandable for non-experts (end-users).  
 
 2.Technical description  
 Documentation of the application from a technical viewpoint. This part must be understandable for (other) developers and implementers, so they can develop it further and/or change it when needed.  
