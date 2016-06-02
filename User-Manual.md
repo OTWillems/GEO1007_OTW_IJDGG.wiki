@@ -181,3 +181,5 @@ GEO1007_Creating_SVG_PieChart_Loop.m
     fid = fopen('CBS_Pie.sld','wt');
     fprintf(fid,'%s',char(SLD(1)));
     fclose(fid);
+
+## Preperation of the shapefiles in QGIS
