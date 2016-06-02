@@ -14,7 +14,7 @@ The first step is to make sure all prerequisites are fulfilled before starting M
 
 ## Run the Matlab code
 
-There are 3 scripts that can be run, temporal visualisation (SVG) of a mirrored y-axis bar chart
+There are two MatLab scripts that need to be run. One script will create y-mirrored bar charts of the usage of the TU Delft buildings during regular and irregular hours, the other script will create pie charts that show the age distributions of the districts in Delft.
 
 `myFunction1`, `myFunction2`, `myFunction3`
 
