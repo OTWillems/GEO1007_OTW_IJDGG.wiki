@@ -211,6 +211,6 @@ Set up GeoServer following the guide that can be found here: https://github.com/
 
 Now the user needs to add all the previous created layers and styles to the GeoServer. After which the user needs to make a group to which the layers need to be added. For ease there is already a folder called GEOWEB which can be found here: https://github.com/OTWillems/GEO1007_OTW_IJDGG when the user copies this folder to the following path all settings are at once correct in GeoServer. Path = apache-tomcat-8.0.33\webapps\geoserver\data\workspaces\GEOWEB
 
-Due to the fact that there are at the moment two different types of charts, the charts need to be separately added to the group in order to be visible at the webmap. This is displayed in the figure below. The layer GEOWEB:CBS_wijk_Delft_centroid which shows the pie charts with the age distribution in the districts of the municipality of Delft is added (position 8).
+Due to the fact that there are at the moment two different types of charts, the charts need to be separately added to the group in order to be visible at the webmap. This is displayed in the figure below. The layer GEOWEB:CBS_wijk_Delft_centroid which shows the pie charts with the age distribution in the districts of the municipality of Delft is added (position 8). Or the user could choose to add the layer DUMMY_shapefile_RD which shows the amount of user of the TU Delft buildings during regular and irregular hours. Now the user can view the data using the OpenLayers.
 
 ![](https://github.com/OTWillems/GEO1007_OTW_IJDGG/blob/master/Add_Pie_chart.PNG)
