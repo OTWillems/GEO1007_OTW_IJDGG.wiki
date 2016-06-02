@@ -63,8 +63,7 @@ Now that the basemap and SVG image with the statistical data are produced the us
 
 ![bar chart of use of buildings](https://github.com/OTWillems/GEO1007_OTW_IJDGG/blob/master/BarChart.PNG)
 
-
-b) statistical pie chart 
+* b) statistical pie chart. This figure shows the age distribution of a few district of the municipality of Delft. The labels of the pie chart mean the following: P 00 14 JR means the percentage of people in that district with an age between 0 and 14 years. The rest of the labels need to be interpreted in the same way.
 
 ![pie chart of demographic age distribution of districts](https://github.com/OTWillems/GEO1007_OTW_IJDGG/blob/master/PieChart.PNG)
 
