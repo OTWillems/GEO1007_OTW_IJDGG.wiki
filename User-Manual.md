@@ -8,7 +8,9 @@ The first step is to make sure all prerequisites are fulfilled before starting M
 
 1) License for MathWorks Matlab
 
-2) Temporal/Statistical data about the features in the shapefile of the (web)map
+2) Temporal/Statistical data about the features in the shapefile of the (web)map. For this case the following data about features in the shapefile of the (web)map are used:
+* DUMMY_DATA.xlsx this file contains dummy data about the usage of the buildings of the TU Delft during regular and irregular hours. File can be found here: https://github.com/OTWillems/GEO1007_OTW_IJDGG
+* CBS_wijk_Delft.dbf this file contains data about the age distributions of the different districts in the municipality of Delft. File can be found here: https://github.com/OTWillems/GEO1007_OTW_IJDGG/tree/master/SHP
 
 ## Run the Matlab code
 
