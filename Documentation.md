@@ -67,10 +67,9 @@ Now that the basemap and SVG image with the statistical data are produced the us
 
 ![pie chart of demographic age distribution of districts](https://github.com/OTWillems/GEO1007_OTW_IJDGG/blob/master/PieChart.PNG)
 
-1.Functionality (user perspective)  
-A short description of the purpose and functionality of your application (what does the application do, how can the user interact with it, what kind of data does it publish / show). This part should be written in a way that it is understandable for non-experts (end-users).  
-
 # Future work
+
+
 
 # Needs to be included:
 
