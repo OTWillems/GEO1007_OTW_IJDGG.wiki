@@ -205,3 +205,6 @@ The SLD files for all the data layers can be found at: https://github.com/OTWill
 
 ![Save the style of the files as SLD file](https://github.com/OTWillems/GEO1007_OTW_IJDGG/blob/master/Save_SLD.PNG)
 
+## GeoServer
+
+Set up GeoServer following the guide that can be found here: https://github.com/OTWillems/GEO1007_OTW_IJDGG/tree/master/Documentation%20GeoServer
