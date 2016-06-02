@@ -182,7 +182,8 @@ GEO1007_Creating_SVG_PieChart_Loop.m
     fprintf(fid,'%s',char(SLD(1)));
     fclose(fid);
 
-The resulting SVG figures from the two Matlab scripts can also be found here: https://github.com/OTWillems/GEO1007_OTW_IJDGG/tree/master/SVG
+The resulting SVG figures from the two Matlab scripts can also be found here: https://github.com/OTWillems/GEO1007_OTW_IJDGG/tree/master/SVG  
+The resulting SLD file from the two MatLab scripts can be found here: https://github.com/OTWillems/GEO1007_OTW_IJDGG (For the bar charts: test.sld and for the pie charts: CBS_Pie.sld)
 
 ## Prepare the shapefiles in QGIS
 
