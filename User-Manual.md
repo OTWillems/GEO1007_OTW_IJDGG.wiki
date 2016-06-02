@@ -208,3 +208,7 @@ The SLD files for all the data layers can be found at: https://github.com/OTWill
 ## GeoServer
 
 Set up GeoServer following the guide that can be found here: https://github.com/OTWillems/GEO1007_OTW_IJDGG/blob/master/Documentation%20GeoServer/Geoweb2016_Assignment_1.pdf
+
+Now the user needs to add all the previous created layers and styles to the GeoServer. After which the user needs to make a group to which the layers need to be added. For ease there is already a folder called GEOWEB which can be found here: https://github.com/OTWillems/GEO1007_OTW_IJDGG when the user copies this folder to the following path all settings are at once correct in GeoServer. Path = apache-tomcat-8.0.33\webapps\geoserver\data\workspaces\GEOWEB
+
+apache-tomcat-8.0.33\webapps\geoserver\data\workspaces\GEOWEB
