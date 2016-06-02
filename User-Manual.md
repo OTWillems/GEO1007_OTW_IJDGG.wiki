@@ -14,7 +14,9 @@ The first step is to make sure all prerequisites are fulfilled before starting M
 
 ## Run the Matlab code
 
-There are two MatLab scripts that need to be run. One script will create y-mirrored bar charts of the usage of the TU Delft buildings during regular and irregular hours, the other script will create pie charts that show the age distributions of the districts in Delft.
+There are two MatLab scripts that need to be run. One script will create y-mirrored bar charts of the usage of the TU Delft buildings during regular and irregular hours, the other script will create pie charts that show the age distributions of the districts in Delft.  
+GEO1007_Creating_SVG_Figures_Loop.m is the MatLab script that creates the bar charts for the buildings of the TU Delft. The script can be found here: https://github.com/OTWillems/GEO1007_OTW_IJDGG  
+GEO1007_Creating_SVG_PieChart_Loop.m  is the MatLab script that creates the pie charts with the age distributions of the districts of Delft. The script can be found here: https://github.com/OTWillems/GEO1007_OTW_IJDGG   
 
 
 `myFunction1`, `myFunction2`, `myFunction3`
