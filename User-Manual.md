@@ -200,7 +200,8 @@ The shapefile that are used as basemap are downloaded from the TOP10NL and clipp
   
 All these files can be found here: https://github.com/OTWillems/GEO1007_OTW_IJDGG/tree/master/SHP
 
-The next step in QGIS is to style all the layers to the wishes of the user. After this the layers styles are saved as SLD file with the save as SLD function of QGIS as can be seen in the figure below. This procedure is done for all the shape files except for the files with the centroids of the respectively the TU Delft buildings and the districts of the municipality of Delft.
+The next step in QGIS is to style all the layers to the wishes of the user. After this the layers styles are saved as SLD file with the save as SLD function of QGIS as can be seen in the figure below. This procedure is done for all the shape files except for the files with the centroids of the respectively the TU Delft buildings and the districts of the municipality of Delft.  
+The SLD files for all the data layers can be found at: https://github.com/OTWillems/GEO1007_OTW_IJDGG/tree/master/SLD
 
 ![Save the style of the files as SLD file](https://github.com/OTWillems/GEO1007_OTW_IJDGG/blob/master/Save_SLD.PNG)
 
