@@ -42,7 +42,7 @@ GEO1007_Creating_SVG_Figures_Loop.m
 
     bno = unique(data(:,1));
     datumxlabel = unique(txt(2:183,2));
-    **% IMPORTANT use the correct formatIn depending on language of the OS
+    % IMPORTANT use the correct formatIn depending on language of the OS
     formatIn = 'dd-m-yyyy';
     %formatIn = 'dd/m/yyyy';
 
