@@ -19,7 +19,7 @@ GEO1007_Creating_SVG_Figures_Loop.m is the MatLab script that creates the bar ch
 GEO1007_Creating_SVG_PieChart_Loop.m  is the MatLab script that creates the pie charts with the age distributions of the districts of Delft. The script can be found here: https://github.com/OTWillems/GEO1007_OTW_IJDGG  
 In order to run the scripts smooth the data files need to be in the same folder as the MatLab scrips. The output of the scripts will be placed in a sub folder called SVG.   
 
-GEO1007_Creating_SVG_Figures_Loop.m
+GEO1007_Creating_SVG_Figures_Loop.m  
     %% GEO1007 - Creating SVG Figures of the usage of the Buildings at the TU Delft Campus
     close all; clear all; clc;
     %-- Created by IJ.D.G. Groeneveld and O.T. Willems
