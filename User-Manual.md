@@ -186,4 +186,14 @@ The resulting SVG figures from the two Matlab scripts can also be found here: ht
 
 ## Prepare the shapefiles in QGIS
 
-The shapefile that are used as basemap are downloaded from the TOP10NL and clipped to the extents of the municipality of Delft. 
+The shapefile that are used as basemap are downloaded from the TOP10NL and clipped to the extents of the municipality of Delft. The following layers are used: 
+* CBS_delft: this file contains the outline of the municipality of Delft.
+* CBS_wijk_Delft: this file contains the outlines of the districts in the municipality of Delft.
+* CBS_wijk_Delft_centroid: this file is contains the centroids of the districts of the municipality of Delft. This file is created using the calculate centroid function of QGIS applied to the file CBS_wijk_Delft.
+* DUMMY_shapefile_RD: this file contains the centroids of the buildings of the TU Delft. This file is created by the TRACK-id group of the GEO1101 Synthesis Project 2015-2016 of the TU Delft.
+* TOP10NL_delft_gebouw: this file contains the outlines of all the buildings in the municipality of Delft.
+* TOP10N_delft_gebouw_TUD: this file contains the outlines of the buildings of the TU Delft.
+* TOP10NL_delft_terrein: this file contains the landuse in the municipality of Delft.
+* TOP10NL_delft_water: this file contains the outlines of all the water bodies in the municipality of Delft.
+* TOP10NL_delft_weg: this file contains all the roads in the municipality of Delft.  
+All these files can be found here: https://github.com/OTWillems/GEO1007_OTW_IJDGG/tree/master/SHP
