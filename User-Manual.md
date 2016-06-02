@@ -16,6 +16,7 @@ The first step is to make sure all prerequisites are fulfilled before starting M
 
 There are two MatLab scripts that need to be run. One script will create y-mirrored bar charts of the usage of the TU Delft buildings during regular and irregular hours, the other script will create pie charts that show the age distributions of the districts in Delft.
 
+
 `myFunction1`, `myFunction2`, `myFunction3`
 
     myFunction
