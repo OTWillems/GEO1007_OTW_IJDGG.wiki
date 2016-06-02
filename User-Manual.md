@@ -183,3 +183,5 @@ GEO1007_Creating_SVG_PieChart_Loop.m
     fclose(fid);
 
 ## Prepare the shapefiles in QGIS
+
+The shapefile that are used as basemap are downloaded from the TOP10NL and clipped to the extents of the municipality of Delft. 
