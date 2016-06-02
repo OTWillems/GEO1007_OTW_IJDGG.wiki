@@ -207,4 +207,4 @@ The SLD files for all the data layers can be found at: https://github.com/OTWill
 
 ## GeoServer
 
-Set up GeoServer following the guide that can be found here: https://github.com/OTWillems/GEO1007_OTW_IJDGG/tree/master/Documentation%20GeoServer
+Set up GeoServer following the guide that can be found here: https://github.com/OTWillems/GEO1007_OTW_IJDGG/blob/master/Documentation%20GeoServer/Geoweb2016_Assignment_1.pdf
