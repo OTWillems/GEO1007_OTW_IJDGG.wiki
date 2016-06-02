@@ -2,7 +2,7 @@
 
 This user manual gives a overview of the steps in running the code to generate the SVGs (for a QGIS map), and how to upload this content to Geoserver with the steps that need to be taken on the Geoserver to show the SVG on a webmap.
 
-## Prepare the data for Matlab
+### Matlab
 
 first make sure you fulfill all prerequisites:
 
