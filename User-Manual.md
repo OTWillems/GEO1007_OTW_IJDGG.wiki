@@ -2,7 +2,7 @@
 
 This user manual gives a overview of the steps in running the code to generate the SVGs (for a QGIS map), and how to upload this content to Geoserver with the steps that need to be taken on the Geoserver to show the SVG on a webmap.
 
-The following link will download the files needed for the steps described below: [ZIP of Geoweb Project](https://github.com/OTWillems/GEO1007_OTW_IJDGG/archive/master.zip)(8.1 MB). It contains all the Matlab code and the QGIS projectfile to view our results.
+The following link will download the files needed for the steps described below: [ZIP of Geoweb Project](https://github.com/OTWillems/GEO1007_OTW_IJDGG/archive/master.zip) (8.1 MB). It contains all the Matlab code and the QGIS projectfile to view our results.
 
 ## Prepare the data for Matlab
 
